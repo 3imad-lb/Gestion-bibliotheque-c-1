@@ -1,0 +1,14 @@
+c:\Users\user\BibliothequeApp\bin\Debug\net8.0\BibliothequeApp.exe
+C:\Users\user\BibliothequeApp\bin\Debug\net8.0\BibliothequeApp.deps.json
+C:\Users\user\BibliothequeApp\bin\Debug\net8.0\BibliothequeApp.runtimeconfig.json
+c:\Users\user\BibliothequeApp\bin\Debug\net8.0\BibliothequeApp.dll
+c:\Users\user\BibliothequeApp\bin\Debug\net8.0\BibliothequeApp.pdb
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.AssemblyInfoInputs.cache
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.AssemblyInfo.cs
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.csproj.CoreCompileInputs.cache
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.dll
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\refint\BibliothequeApp.dll
+c:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.pdb
+C:\Users\user\BibliothequeApp\obj\Debug\net8.0\BibliothequeApp.genruntimeconfig.cache
+C:\Users\user\BibliothequeApp\obj\Debug\net8.0\ref\BibliothequeApp.dll
